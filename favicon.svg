@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Curage Canalisation">
+  <rect width="64" height="64" rx="14" fill="#0F1620"/>
+  <path d="M14 14h6v6h-6zM26 8h6v6h-6zM38 14h6v6h-6z" fill="#FF6A00"/>
+  <path d="M20 20c0 8 4 10 4 18s-6 8-6 14" fill="none" stroke="#FF6A00" stroke-width="6" stroke-linecap="round"/>
+  <path d="M44 20c0 8-4 10-4 18s6 8 6 14" fill="none" stroke="#EEF1F4" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="32" cy="40" r="4.5" fill="#FF6A00"/>
+</svg>
